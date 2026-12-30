@@ -24,5 +24,8 @@ repositories {
 
 dependencies {
     implementation("org.openeel.libwebpubmanifest:weppub-model:1.0.0")
+    implementation("org.openeel.libwebpubmanifest:webpub-resources:1.0.0")
 }
 ```
+
+The `webpub-resources` artifact provides the OPDS feed and publication datasource interfaces.

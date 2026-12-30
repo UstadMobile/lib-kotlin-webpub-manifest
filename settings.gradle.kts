@@ -1,4 +1,5 @@
 rootProject.name = "lib-kotlin-webpub-manifest"
+enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 
 pluginManagement {
     repositories {
@@ -22,3 +23,4 @@ dependencyResolutionManagement {
 }
 
 include(":weppub-model")
+include(":webpub-resources")

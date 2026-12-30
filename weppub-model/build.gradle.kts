@@ -5,10 +5,6 @@ plugins {
     id("maven-publish")
 }
 
-System.getenv("GIT_TAG_NAME")?.also {
-    version = it
-}
-
 kotlin {
 
     compilerOptions {
