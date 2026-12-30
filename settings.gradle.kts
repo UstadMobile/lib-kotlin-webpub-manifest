@@ -1,4 +1,4 @@
-rootProject.name = "lib-opds-model"
+rootProject.name = "lib-kotlin-webpub-manifest"
 
 pluginManagement {
     repositories {
@@ -20,3 +20,5 @@ dependencyResolutionManagement {
         maven("https://devserver3.ustadmobile.com/maven2/")
     }
 }
+
+include(":weppub-model")

@@ -14,7 +14,7 @@ variable).
 
 ### Using as a dependency
 
-Maven coordinates: `org.openeel.opdsmodel:lib-opds-model:1.0.0` (Kotlin Multiplatform: Android and
+Maven coordinates: `org.openeel.libwebpubmanifest:weppub-model:1.0.0` (Kotlin Multiplatform: Android and
 JVM).
 
 ```kotlin
@@ -23,6 +23,6 @@ repositories {
 }
 
 dependencies {
-    implementation("org.openeel.opdsmodel:lib-opds-model:1.0.0")
+    implementation("org.openeel.libwebpubmanifest:weppub-model:1.0.0")
 }
 ```
