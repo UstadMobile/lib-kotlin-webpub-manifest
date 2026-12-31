@@ -10,7 +10,7 @@ kotlinx-date-time = "0.8.0"
 openeel-common-serializers = "1.0.0"
 kotlinx-coroutines = "1.11.0"
 ktor = "3.6.0"
-openeel-dataloadstate = "0.1.7b"
+openeel-dataloadstate = "0.1.7e"
 
 [libraries]
 kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinxSerializationJson" }
@@ -19,6 +19,7 @@ kotlinx-date-time = { module = "org.jetbrains.kotlinx:kotlinx-datetime", version
 openeel-common-serializers = { module = "org.openeel.commonserializers:openeel-common-serializers", version.ref = "openeel-common-serializers" }
 kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinx-coroutines" }
 ktor-http = { module = "io.ktor:ktor-http", version.ref = "ktor" }
+ktor-client-core = { module = "io.ktor:ktor-client-core", version.ref = "ktor" }
 openeel-dataloadstate = { module = "org.openeel.kotlinxapi:lib-dataloadstate", version.ref = "openeel-dataloadstate" }
 
 [plugins]
