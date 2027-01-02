@@ -24,4 +24,5 @@ dependencyResolutionManagement {
 
 include(":weppub-model")
 include(":webpub-resources")
+include(":webpub-resources-db")
 include(":webpub-resource-http")

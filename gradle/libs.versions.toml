@@ -11,6 +11,12 @@ openeel-common-serializers = "1.0.0"
 kotlinx-coroutines = "1.11.0"
 ktor = "3.6.0"
 openeel-dataloadstate = "0.1.7e"
+room = "2.8.4"
+ksp = "2.3.10"
+sqlite-bundled = "2.7.0"
+openeel-thriftyhttp = "0.1.1"
+kotlinx-atomicfu = "0.33.0"
+junit = "4.13.2"
 
 [libraries]
 kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinxSerializationJson" }
@@ -21,8 +27,17 @@ kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-c
 ktor-http = { module = "io.ktor:ktor-http", version.ref = "ktor" }
 ktor-client-core = { module = "io.ktor:ktor-client-core", version.ref = "ktor" }
 openeel-dataloadstate = { module = "org.openeel.kotlinxapi:lib-dataloadstate", version.ref = "openeel-dataloadstate" }
+androidx-room-compiler = { module = "androidx.room:room-compiler", version.ref = "room" }
+androidx-room-runtime = { module = "androidx.room:room-runtime", version.ref = "room" }
+androidx-room-ktx = { module = "androidx.room:room-ktx", version.ref = "room" }
+androidx-sqlite-bundled = { module = "androidx.sqlite:sqlite-bundled", version.ref = "sqlite-bundled" }
+openeel-thriftyhttp-xxhash = { module = "org.openeel.thriftyhttp:lib-xxhash", version.ref = "openeel-thriftyhttp" }
+kotlinx-atomicfu = { module = "org.jetbrains.kotlinx:atomicfu", version.ref = "kotlinx-atomicfu" }
+junit = { module = "junit:junit", version.ref = "junit" }
 
 [plugins]
 kotlinMultiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
 kotlinSerialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
 androidKotlinMultiplatformLibrary = { id = "com.android.kotlin.multiplatform.library", version.ref = "agp" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+room = { id = "androidx.room", version.ref = "room" }
